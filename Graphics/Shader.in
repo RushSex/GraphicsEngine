@@ -1,0 +1,10 @@
+#include "Graphics/DirectX12/Shader.hpp"
+
+namespace ge::dx12 {
+std::string_view shaderSource() noexcept {
+    static constexpr char source[] = R"HEX(@WATER@)HEX"
+R"HEX(
+@HLSL@)HEX";
+    return {source, sizeof(source) - 1};
+}
+} // namespace ge::dx12
